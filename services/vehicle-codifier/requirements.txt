@@ -1,0 +1,7 @@
+# All packages below ship pre-built wheels for cp311-cp314 on Windows x86_64
+# (or are pure-Python). uvicorn[standard] intentionally NOT used: its
+# transitive deps (httptools, websockets, watchfiles) lack cp314-win_amd64
+# wheels and would force a source build that requires MSVC.
+fastapi>=0.115,<1.0
+uvicorn>=0.34,<1.0
+pydantic>=2.10,<3.0

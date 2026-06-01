@@ -1,0 +1,129 @@
+[
+  {
+    "index": 0,
+    "row_idx": 1001,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "HIACE",
+      "modelo": "2018",
+      "descveh": "TOYOTA HIACE 2018",
+      "vin": "JTFXX29P5XX000001",
+      "tipveh": "PICK UP"
+    },
+    "suggested_cvegs": "9999",
+    "manually_selected_cvegs": null,
+    "decision": "review",
+    "amis_status": "FAIL",
+    "original_amis_status": "FAIL",
+    "candidates": [
+      {"cvegs": "5678", "descveh": "TOYOTA HIACE COMMUTER VAN 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.92, "sumabas": 450000.0},
+      {"cvegs": "5680", "descveh": "TOYOTA HIACE 14 PASAJEROS 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.85, "sumabas": 480000.0},
+      {"cvegs": "5682", "descveh": "TOYOTA HIACE PANEL 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.78, "sumabas": 420000.0}
+    ]
+  },
+  {
+    "index": 1,
+    "row_idx": 1002,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "HIACE",
+      "modelo": "2018",
+      "descveh": "TOYOTA HIACE 2018",
+      "vin": "JTFXX29P5XX000002",
+      "tipveh": "PICK UP"
+    },
+    "suggested_cvegs": "9999",
+    "manually_selected_cvegs": null,
+    "decision": "review",
+    "amis_status": "FAIL",
+    "original_amis_status": "FAIL",
+    "candidates": [
+      {"cvegs": "5678", "descveh": "TOYOTA HIACE COMMUTER VAN 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.92, "sumabas": 450000.0},
+      {"cvegs": "5680", "descveh": "TOYOTA HIACE 14 PASAJEROS 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.85, "sumabas": 480000.0}
+    ]
+  },
+  {
+    "index": 2,
+    "row_idx": 1003,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "HIACE",
+      "modelo": "2019",
+      "descveh": "TOYOTA HIACE 2019",
+      "vin": "JTFXX29P5XX000003",
+      "tipveh": "PICK UP"
+    },
+    "suggested_cvegs": "9999",
+    "manually_selected_cvegs": null,
+    "decision": "review",
+    "amis_status": "FAIL",
+    "original_amis_status": "FAIL",
+    "candidates": [
+      {"cvegs": "6678", "descveh": "TOYOTA HIACE COMMUTER VAN 2019", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2019, "score": 0.91, "sumabas": 470000.0},
+      {"cvegs": "6680", "descveh": "TOYOTA HIACE 14 PASAJEROS 2019", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2019, "score": 0.84, "sumabas": 500000.0}
+    ]
+  },
+  {
+    "index": 3,
+    "row_idx": 1004,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "HIACE",
+      "modelo": "2018",
+      "descveh": "TOYOTA HIACE COMMUTER 2018",
+      "vin": "JTFXX29P5XX000004",
+      "tipveh": "PICK UP"
+    },
+    "suggested_cvegs": "9999",
+    "manually_selected_cvegs": null,
+    "decision": "review",
+    "amis_status": "FAIL",
+    "original_amis_status": "FAIL",
+    "candidates": [
+      {"cvegs": "5678", "descveh": "TOYOTA HIACE COMMUTER VAN 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.94, "sumabas": 450000.0},
+      {"cvegs": "5683", "descveh": "TOYOTA HIACE COMMUTER LARGA 2018", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2018, "score": 0.88, "sumabas": 465000.0}
+    ]
+  },
+  {
+    "index": 4,
+    "row_idx": 1005,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "HIACE",
+      "modelo": "2020",
+      "descveh": "TOYOTA HIACE 2020",
+      "vin": "JTFXX29P5XX000005",
+      "tipveh": "PICK UP"
+    },
+    "suggested_cvegs": "9999",
+    "manually_selected_cvegs": null,
+    "decision": "review",
+    "amis_status": "FAIL",
+    "original_amis_status": "FAIL",
+    "candidates": [
+      {"cvegs": "7678", "descveh": "TOYOTA HIACE COMMUTER VAN 2020", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2020, "score": 0.93, "sumabas": 510000.0},
+      {"cvegs": "7680", "descveh": "TOYOTA HIACE 14 PASAJEROS 2020", "marca": "TOYOTA", "submarca": "HIACE", "modelo": 2020, "score": 0.86, "sumabas": 540000.0}
+    ]
+  },
+  {
+    "index": 5,
+    "row_idx": 1006,
+    "extracted_fields": {
+      "marca": "TOYOTA",
+      "submarca": "COROLLA",
+      "modelo": "2020",
+      "descveh": "TOYOTA COROLLA LE 2020",
+      "vin": "JTDXX42P5XX000006",
+      "tipveh": "AUTO"
+    },
+    "suggested_cvegs": "1234",
+    "manually_selected_cvegs": null,
+    "decision": "ok",
+    "amis_status": "OK",
+    "original_amis_status": "OK",
+    "candidates": [
+      {"cvegs": "1234", "descveh": "TOYOTA COROLLA LE 2020", "marca": "TOYOTA", "submarca": "COROLLA", "modelo": 2020, "score": 0.97, "sumabas": 295000.0},
+      {"cvegs": "1236", "descveh": "TOYOTA COROLLA SE 2020", "marca": "TOYOTA", "submarca": "COROLLA", "modelo": 2020, "score": 0.91, "sumabas": 305000.0}
+    ]
+  }
+]
